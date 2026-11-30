@@ -36,4 +36,3 @@ Disallow: /
 # Sitemaps
 Sitemap: https://kane.mx/sitemap.xml
 Sitemap: https://kane.mx/en/sitemap.xml
-Sitemap: https://kane.mx/zh/sitemap.xml
